@@ -22,9 +22,6 @@ import apps
 from . import views
 urlpatterns = [
 
-    # ModuleNotFoundError: No module named 'Blog'
-    # path("blob//", include("Blog.urls")),
-
     path('admin/', admin.site.urls),
 
     path("api/agent_model/", include('AgentModel.urls')),
